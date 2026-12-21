@@ -9,7 +9,7 @@ DOMAIN-SUFFIX,twimg.com,PROXY
 DOMAIN-SUFFIX,t.co,PROXY
 
 # 自定义代理域名
-DOMAIN-SUFFIX,nbyy.cc,PROXY
+
 
 # 可选：如遇节点 UDP 不稳导致视频/图片加载卡死，可取消下方注释禁用 QUIC，强制回落到 TCP
 # AND,((PROTOCOL,UDP),(DEST-PORT,443)),REJECT-NO-DROP
