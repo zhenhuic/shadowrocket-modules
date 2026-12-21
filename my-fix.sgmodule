@@ -1,0 +1,12 @@
+#!name=我的自定义分流补丁
+#!desc=用于覆盖主配置的个人修正规则（优先于主配置生效）
+
+[Rule]
+# 强制 X / Twitter 及其媒体 CDN 走代理
+DOMAIN-SUFFIX,x.com,PROXY
+DOMAIN-SUFFIX,twitter.com,PROXY
+DOMAIN-SUFFIX,twimg.com,PROXY
+DOMAIN-SUFFIX,t.co,PROXY
+
+# 可选：如遇节点 UDP 不稳导致视频/图片加载卡死，可取消下方注释禁用 QUIC，强制回落到 TCP
+# AND,((PROTOCOL,UDP),(DEST-PORT,443)),REJECT-NO-DROP
